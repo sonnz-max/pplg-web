@@ -225,3 +225,21 @@ body{
         max-width: 300px;
     }
 }
+
+@media (max-width: 600px) {
+    #blok {
+        padding: 12px;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    header {
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+}
