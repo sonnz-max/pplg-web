@@ -203,6 +203,22 @@ body{
     }
 }
 
+/* Responsive Skills */
+.skill-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.skill-card {
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+@media (max-width: 600px) {
+    .skill-container {
+        grid-template-columns: 1fr;
+        padding: 0 15px;
+    }
+}
 @media (max-width: 480px) {
     .member-container {
         grid-template-columns: 1fr;
