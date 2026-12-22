@@ -22,7 +22,7 @@ nav a {
 #blok {
 	background-color: #172B4D;
 	padding: 	20px;
-	border-radius: 10px;
+	border-radius: 0 0 10px 10px;
 }
 body{
 	color: white;
