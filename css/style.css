@@ -244,8 +244,8 @@ body{
     header {
         gap: 10px;
     }
-
-	.gallery-container {
+}
+.gallery-container {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 15px;
@@ -274,4 +274,3 @@ body{
     nav a {
         font-size: 14px;
     }
-}
